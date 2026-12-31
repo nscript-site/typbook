@@ -451,7 +451,7 @@ typst compile --font-path fonts/ main.typ book.pdf
 
 - `columns(n, gutter: ...)` 用于分栏；跨栏大图可用
   `place(top, float: true, span: 2 ...)` 一类布局（按实际版式调整）。
-- 页眉页脚里用到页码/章节名时用 `context`（见 `context_state.md`），并用
+- 页眉页脚里用到页码/章节名时用 `context`（见 `context_state.typ`），并用
   `if` 控制首页或章首页不显示页眉。
 
 == 5. 页码、目录与交叉引用
@@ -476,7 +476,7 @@ typst compile --font-path fonts/ main.typ book.pdf
 
 - `outline` 自动生成目录（基于 `heading` 标题，支持
   `depth`、`indent`、`title`）。
-- 交叉引用用 `<label>` + `@label`（见 `query.md`）；图表公式编号用
+- 交叉引用用 `<label>` + `@label`（见 `query.typ`）；图表公式编号用
   `figure(numbering: ...)`、`set heading(numbering: ...)`；脚注
   `#footnote[...]`。
 - 书籍类项目建议先定"章—节—小节"编号规则与图表编号规则，统一用

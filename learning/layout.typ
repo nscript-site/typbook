@@ -10,7 +10,7 @@
 `sticky` 则让一个块与紧随其后的内容"粘"在一起、不被分页拆开。
 ]
 
-本文标注"实测"的结论均在 Typst 0.15.1 上验证过。解析 / 求值 / 导出的完整管线见 `learning/process.md`，本文重点放在布局本身。
+本文标注"实测"的结论均在 Typst 0.15.1 上验证过。解析 / 求值 / 导出的完整管线见 `process.typ`，本文重点放在布局本身。
 
 == 0. 先建立直觉：布局到底是什么
 
@@ -265,7 +265,7 @@ Typst 只有两个最基础的布局盒子：
 ]
 ```
 
-- `measure` 适合做"根据内容宽度画边框 / 定位"；`layout` 适合让内容自适应容器宽高；`here()` / `locate` 取得位置；`query` 查询全文元素位置（见 `learning/query.md`、`learning/context_state.md`、`learning/counter.md`）。
+- `measure` 适合做"根据内容宽度画边框 / 定位"；`layout` 适合让内容自适应容器宽高；`here()` / `locate` 取得位置；`query` 查询全文元素位置（见 `query.typ`、`context_state.typ`、`counter.typ`）。
 - `layout(size => ...)` 中 `size.height` 在高度不受限时拿到的是所在区域可用高度（实测：40mm 宽的块里得到宽度 113.39pt，高度为剩余区域高度 124.72pt）。不要假设它是内容高度。
 - 这些函数让布局"自引用"，因此 Typst 需要多轮布局才能收敛；这也是布局阶段反复迭代的直接原因。
 
